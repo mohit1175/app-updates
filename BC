@@ -1,0 +1,11 @@
+{
+  "com.abcomapps.VishnuSahastraNam": {
+    "minVersionName": "1.0.0",
+    "majorUpdateMessageType": "force",
+    "minorUpdateMessageType": "option",
+    "patchUpdateMessageType": "skip",
+    "revisionUpdateMessageType": "skip",
+    "forceVersionName": "4.0.0", 
+    "latestVersionName": "4.0.0" 
+  }
+}
